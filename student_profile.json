@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "site_title": "Jordan Rivera — Computer Science Student Portfolio",
+    "site_description": "Portfolio of Jordan Rivera, an undergraduate Computer Science student building full-stack web apps, distributed systems tools, and accessible interfaces.",
+    "is_sample_notice": "Sample portfolio template — edit student_profile.json to customize all details."
+  },
+  "profile": {
+    "full_name": "Jordan Rivera",
+    "initials": "JR",
+    "headline": "B.S. Computer Science Student & Full-Stack Developer",
+    "tagline": "Building reliable web applications, developer tools, and accessible user interfaces.",
+    "location": "Austin, TX (Sample Location)",
+    "availability": "Open to 2027 New-Grad Software Engineering Roles & Internships",
+    "email": "jordan.rivera.sample@example.edu",
+    "phone": "(555) 014-2890",
+    "avatar_url": "/static/images/profile-avatar.svg",
+    "avatar_alt": "Illustrated portrait avatar of Jordan Rivera",
+    "resume_filename": "Jordan_Rivera_Sample_Resume.pdf",
+    "intro_paragraphs": [
+      "I am a senior Computer Science undergraduate passionate about turning complex ideas into clean, maintainable software. My coursework and personal builds span Python/Flask backend services, SQLite and PostgreSQL data modeling, and responsive front-end engineering.",
+      "Outside of classes, I collaborate with peers in student engineering clubs, contribute documentation and bug fixes to open-source tools, and mentor first-year students during introductory programming labs."
+    ],
+    "highlights": [
+      { "label": "Degree Track", "value": "B.S. Computer Science (2027)" },
+      { "label": "Focus Areas", "value": "Backend APIs, Web Security, UI/UX" },
+      { "label": "Status", "value": "Seeking Full-Time / Internship" }
+    ],
+    "social_links": [
+      { "name": "GitHub", "url": "https://github.com/example-student", "handle": "@example-student" },
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/example-student", "handle": "in/example-student" },
+      { "name": "Email", "url": "mailto:jordan.rivera.sample@example.edu", "handle": "jordan.rivera.sample@example.edu" }
+    ]
+  },
+  "education": [
+    {
+      "slug": "bs-computer-science-state-univ",
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "Sample State University",
+      "location": "Austin, TX",
+      "period": "Aug 2023 – May 2027 (Expected)",
+      "gpa": "3.82 / 4.00",
+      "summary": "Concentrating in Software Engineering and Information Security with an emphasis on web systems and databases.",
+      "coursework": [
+        "Data Structures & Algorithms",
+        "Operating Systems",
+        "Database Management Systems",
+        "Computer Networks",
+        "Software Engineering & Testing",
+        "Web Application Security"
+      ]
+    },
+    {
+      "slug": "stem-honors-high-school",
+      "degree": "High School Diploma — STEM & Computer Science Track",
+      "institution": "Oakridge Preparatory Academy (Sample)",
+      "location": "San Antonio, TX",
+      "period": "Aug 2019 – May 2023",
+      "gpa": "3.94 / 4.00",
+      "summary": "Completed AP Computer Science A, AP Calculus BC, and led the school robotics programming sub-team.",
+      "coursework": [
+        "AP Computer Science A",
+        "AP Calculus BC",
+        "Introductory Digital Electronics"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "slug": "languages",
+      "category": "Programming Languages",
+      "items": [
+        { "name": "Python", "level": "Advanced" },
+        { "name": "JavaScript (ES6+)", "level": "Proficient" },
+        { "name": "SQL", "level": "Proficient" },
+        { "name": "HTML5 & CSS3", "level": "Advanced" },
+        { "name": "C / C++", "level": "Intermediate" },
+        { "name": "Bash / Shell", "level": "Intermediate" }
+      ]
+    },
+    {
+      "slug": "frameworks-web",
+      "category": "Frameworks & Web Technologies",
+      "items": [
+        { "name": "Flask & Jinja2", "level": "Advanced" },
+        { "name": "RESTful API Design", "level": "Proficient" },
+        { "name": "WTForms & CSRF Protection", "level": "Proficient" },
+        { "name": "Responsive CSS Grid & Flexbox", "level": "Advanced" },
+        { "name": "React (Foundations)", "level": "Intermediate" },
+        { "name": "Web Accessibility (WCAG AA)", "level": "Proficient" }
+      ]
+    },
+    {
+      "slug": "data-tools",
+      "category": "Databases, Testing & Tooling",
+      "items": [
+        { "name": "SQLite", "level": "Proficient" },
+        { "name": "PostgreSQL", "level": "Intermediate" },
+        { "name": "pytest & Unit Testing", "level": "Proficient" },
+        { "name": "Git & GitHub Workflows", "level": "Advanced" },
+        { "name": "Linux CLI", "level": "Proficient" },
+        { "name": "Docker (Basics)", "level": "Intermediate" }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "slug": "cert-python-web-dev",
+      "title": "Python Web Development Specialization (Sample)",
+      "issuer": "Coursera / University Partner",
+      "issued_date": "Oct 2025",
+      "credential_id": "SAMPLE-PY-2025-104",
+      "credential_url": "https://example.org/credentials/sample-py-2025",
+      "description": "Covered WSGI fundamentals, Flask routing, database migrations, authentication, and automated test suites."
+    },
+    {
+      "slug": "cert-cloud-foundations",
+      "title": "Cloud Practitioner Foundations (Sample)",
+      "issuer": "Cloud Academy",
+      "issued_date": "Jun 2025",
+      "credential_id": "SAMPLE-CLD-2025-882",
+      "credential_url": "https://example.org/credentials/sample-cld-2025",
+      "description": "Demonstrated core understanding of cloud networking, IAM least privilege, object storage, and observability."
+    },
+    {
+      "slug": "cert-web-accessibility",
+      "title": "Accessible Web Design & ARIA Essentials (Sample)",
+      "issuer": "edX / W3Cx Sample Track",
+      "issued_date": "Jan 2025",
+      "credential_id": "SAMPLE-A11Y-2025-319",
+      "credential_url": "",
+      "description": "Focused on keyboard navigation, semantic landmarks, accessible form validation, and screen-reader ergonomics."
+    }
+  ],
+  "achievements": [
+    {
+      "slug": "ach-deans-list",
+      "title": "Dean's Honor List — Engineering & Sciences (Sample)",
+      "organization": "Sample State University",
+      "date": "Fall 2023 – Spring 2026",
+      "category": "Academic",
+      "description": "Recognized across six consecutive semesters for maintaining a term GPA above 3.75 in full-time CS coursework."
+    },
+    {
+      "slug": "ach-campus-hackathon",
+      "title": "Best Civic Utility Prototype — Campus Hackathon (Sample)",
+      "organization": "Annual Student CodeFest",
+      "date": "Nov 2025",
+      "category": "Competition",
+      "description": "Collaborated in a 4-person team to build an accessible campus transit and study-room availability tracker in 24 hours."
+    },
+    {
+      "slug": "ach-lab-mentor",
+      "title": "Undergraduate Teaching Assistant — Intro to Python (Sample)",
+      "organization": "Department of Computer Science",
+      "date": "Jan 2025 – Present",
+      "category": "Leadership",
+      "description": "Facilitated weekly lab sessions for 35+ first-year students, debugging syntax, recursion, and testing exercises."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "study-pulse-planner",
+      "title": "StudyPulse — Course & Assignment Tracker",
+      "category": "Full-Stack Web",
+      "period": "2026",
+      "featured": true,
+      "summary": "A responsive academic workload planner built with Flask and SQLite that helps students balance deadlines, lab milestones, and weekly study blocks.",
+      "description": "Designed a clean relational schema for courses, assignments, and study logs with server-side validation, CSRF-protected forms, and an accessible weekly calendar view. Includes automated pytest coverage for scheduling edge cases.",
+      "technologies": ["Python", "Flask", "SQLite", "Jinja2", "CSS Grid", "pytest"],
+      "screenshot_url": "/static/images/project-studypulse.svg",
+      "screenshot_alt": "StudyPulse dashboard mockup showing course progress cards and upcoming deadlines",
+      "demo_url": "https://example.org/demos/studypulse",
+      "repo_url": "https://github.com/example-student/studypulse-sample"
+    },
+    {
+      "slug": "campus-transit-live",
+      "title": "CampusLoop — Shuttle & Study Room Finder",
+      "category": "Web & APIs",
+      "period": "2025",
+      "featured": true,
+      "summary": "A lightweight mobile-first web app aggregating campus shuttle stop ETAs and library study-room availability into one accessible view.",
+      "description": "Built as a 24-hour hackathon project with a normalized JSON feed adapter, keyboard-navigable filter chips, and offline-friendly cached timetables for low-signal campus buildings.",
+      "technologies": ["JavaScript", "Python", "REST API", "HTML5", "ARIA", "SQLite"],
+      "screenshot_url": "/static/images/project-campusloop.svg",
+      "screenshot_alt": "CampusLoop mobile-first interface mockup with shuttle arrival times and room status badges",
+      "demo_url": "https://example.org/demos/campusloop",
+      "repo_url": "https://github.com/example-student/campusloop-sample"
+    },
+    {
+      "slug": "log-sentinel-cli",
+      "title": "LogSentinel — HTTP Access Log Analyzer",
+      "category": "Systems & Security",
+      "period": "2025",
+      "featured": false,
+      "summary": "A Python CLI and HTML report generator that parses web server logs to highlight anomalous status spikes, slow endpoints, and top user agents.",
+      "description": "Implemented streaming log parsing for large files without loading entire logs into memory, producing concise terminal summaries and static self-contained HTML diagnostic reports.",
+      "technologies": ["Python", "CLI", "Regex", "SQLite", "pytest"],
+      "screenshot_url": "/static/images/project-logsentinel.svg",
+      "screenshot_alt": "LogSentinel report preview showing HTTP status distribution and latency summary",
+      "demo_url": "",
+      "repo_url": "https://github.com/example-student/logsentinel-sample"
+    },
+    {
+      "slug": "markdown-flashcards",
+      "title": "NoteCards — Markdown Spaced-Repetition Deck",
+      "category": "Developer Tools",
+      "period": "2024",
+      "featured": false,
+      "summary": "Converts structured Markdown lecture notes into keyboard-driven flashcard review decks using a simplified SM-2 interval scheduler.",
+      "description": "Created to streamline exam review from personal class notes. Parses Q/A blocks from plain Markdown files, tracks review confidence locally, and exports deck statistics.",
+      "technologies": ["Python", "JavaScript", "Markdown", "Flask", "CSS3"],
+      "screenshot_url": "/static/images/project-notecards.svg",
+      "screenshot_alt": "NoteCards study interface showing a flashcard prompt, code snippet, and confidence buttons",
+      "demo_url": "https://example.org/demos/notecards",
+      "repo_url": "https://github.com/example-student/notecards-sample"
+    }
+  ]
+}

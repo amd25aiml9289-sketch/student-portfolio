@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="avatarTitle avatarDesc">
+  <title id="avatarTitle">Jordan Rivera Portrait Avatar</title>
+  <desc id="avatarDesc">Clean geometric illustrated portrait avatar for a computer science student portfolio</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3c6a5"/>
+      <stop offset="100%" stop-color="#e5ae87"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="360" rx="32" fill="url(#bgGrad)"/>
+  <circle cx="290" cy="70" r="46" fill="#2dd4bf" opacity="0.14"/>
+  <circle cx="64" cy="290" r="64" fill="#38bdf8" opacity="0.1"/>
+  <!-- Subtle grid dots -->
+  <g fill="#94a3b8" opacity="0.22">
+    <circle cx="42" cy="48" r="2.5"/><circle cx="62" cy="48" r="2.5"/><circle cx="82" cy="48" r="2.5"/>
+    <circle cx="42" cy="68" r="2.5"/><circle cx="62" cy="68" r="2.5"/><circle cx="82" cy="68" r="2.5"/>
+  </g>
+  <!-- Shoulders / Sweater -->
+  <path d="M72 360 C72 276, 114 244, 180 244 C246 244, 288 276, 288 360 Z" fill="url(#shirtGrad)"/>
+  <path d="M144 246 L180 278 L216 246" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+  <!-- Neck -->
+  <rect x="156" y="206" width="48" height="48" rx="20" fill="#dca178"/>
+  <!-- Hair back -->
+  <path d="M108 148 C108 92, 140 66, 182 66 C228 66, 254 96, 254 148 L248 164 L114 164 Z" fill="#1e1b2e"/>
+  <!-- Ears -->
+  <circle cx="114" cy="156" r="14" fill="#e5ae87"/>
+  <circle cx="246" cy="156" r="14" fill="#e5ae87"/>
+  <!-- Face -->
+  <rect x="118" y="96" width="124" height="132" rx="58" fill="url(#skinGrad)"/>
+  <!-- Hair front -->
+  <path d="M114 134 C118 86, 152 68, 190 70 C226 72, 248 96, 248 134 C232 112, 206 106, 178 112 C152 118, 130 120, 114 134 Z" fill="#1e1b2e"/>
+  <!-- Glasses -->
+  <g stroke="#0f172a" stroke-width="4" fill="#ffffff" fill-opacity="0.12">
+    <rect x="132" y="138" width="40" height="28" rx="9"/>
+    <rect x="188" y="138" width="40" height="28" rx="9"/>
+    <line x1="172" y1="150" x2="188" y2="150" fill="none"/>
+  </g>
+  <!-- Eyes -->
+  <circle cx="152" cy="152" r="4.5" fill="#0f172a"/>
+  <circle cx="208" cy="152" r="4.5" fill="#0f172a"/>
+  <circle cx="153.5" cy="150.5" r="1.4" fill="#ffffff"/>
+  <circle cx="209.5" cy="150.5" r="1.4" fill="#ffffff"/>
+  <!-- Eyebrows -->
+  <path d="M136 130 Q152 124 168 130" fill="none" stroke="#1e1b2e" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M192 130 Q208 124 224 130" fill="none" stroke="#1e1b2e" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Smile -->
+  <path d="M158 186 Q180 202 202 186" fill="none" stroke="#9a5b3c" stroke-width="4" stroke-linecap="round"/>
+  <!-- Laptop corner accent -->
+  <rect x="234" y="294" width="94" height="52" rx="10" fill="#0f172a" opacity="0.88"/>
+  <text x="281" y="325" text-anchor="middle" font-family="monospace" font-size="18" font-weight="700" fill="#2dd4bf">&lt;/&gt;</text>
+</svg>

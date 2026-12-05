@@ -1,0 +1,94 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6644 >>
+stream
+BT /F2 20 Tf 0.060 0.090 0.160 rg 1 0 0 1 48 752 Tm (Jordan Rivera) Tj ET
+BT /F1 11 Tf 0.050 0.460 0.430 rg 1 0 0 1 48 732 Tm (B.S. Computer Science Student & Full-Stack Developer) Tj ET
+BT /F1 9 Tf 0.300 0.350 0.440 rg 1 0 0 1 48 717 Tm (Austin, TX \(Sample Location\) | jordan.rivera.sample@example.edu | \(555\) 014-2890) Tj ET
+BT /F2 10 Tf 0.050 0.460 0.430 rg 1 0 0 1 48 697 Tm (PROFILE SUMMARY) Tj ET
+0.05 0.46 0.43 RG 0.8 w 48 692 m 564 692 l S
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 679 Tm (I am a senior Computer Science undergraduate passionate about turning complex ideas into) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 667 Tm (clean, maintainable software. My coursework and personal builds span Python/Flask backend) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 655 Tm (services, SQLite and PostgreSQL data modeling, and responsive front-end engineering.) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 641 Tm (Outside of classes, I collaborate with peers in student engineering clubs, contribute) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 629 Tm (documentation and bug fixes to open-source tools, and mentor first-year students during) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 617 Tm (introductory programming labs.) Tj ET
+BT /F2 10 Tf 0.050 0.460 0.430 rg 1 0 0 1 48 597 Tm (EDUCATION) Tj ET
+0.05 0.46 0.43 RG 0.8 w 48 592 m 564 592 l S
+BT /F2 10 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 579 Tm (Bachelor of Science in Computer Science - Sample State University \(Aug 2023 - May 2027) Tj ET
+BT /F2 10 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 566 Tm (\(Expected\)\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 553 Tm (GPA: 3.82 / 4.00 | Concentrating in Software Engineering and Information Security with an) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 541 Tm (emphasis on web systems and databases.) Tj ET
+BT /F1 8 Tf 0.330 0.390 0.490 rg 1 0 0 1 56 529 Tm (Coursework: Data Structures & Algorithms, Operating Systems, Database Management Systems,) Tj ET
+BT /F1 8 Tf 0.330 0.390 0.490 rg 1 0 0 1 56 518 Tm (Computer Networks, Software Engineering & Testing, Web Application Security) Tj ET
+BT /F2 10 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 504 Tm (High School Diploma -- STEM & Computer Science Track - Oakridge Preparatory Academy \(Sample\)) Tj ET
+BT /F2 10 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 491 Tm (\(Aug 2019 - May 2023\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 478 Tm (GPA: 3.94 / 4.00 | Completed AP Computer Science A, AP Calculus BC, and led the school) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 466 Tm (robotics programming sub-team.) Tj ET
+BT /F1 8 Tf 0.330 0.390 0.490 rg 1 0 0 1 56 454 Tm (Coursework: AP Computer Science A, AP Calculus BC, Introductory Digital Electronics) Tj ET
+BT /F2 10 Tf 0.050 0.460 0.430 rg 1 0 0 1 48 434 Tm (TECHNICAL SKILLS) Tj ET
+0.05 0.46 0.43 RG 0.8 w 48 429 m 564 429 l S
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 416 Tm (Programming Languages: Python, JavaScript \(ES6+\), SQL, HTML5 & CSS3, C / C++, Bash / Shell) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 404 Tm (Frameworks & Web Technologies: Flask & Jinja2, RESTful API Design, WTForms & CSRF) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 392 Tm (Protection, Responsive CSS Grid & Flexbox, React \(Foundations\), Web Accessibility \(WCAG AA\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 380 Tm (Databases, Testing & Tooling: SQLite, PostgreSQL, pytest & Unit Testing, Git & GitHub) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 368 Tm (Workflows, Linux CLI, Docker \(Basics\)) Tj ET
+BT /F2 10 Tf 0.050 0.460 0.430 rg 1 0 0 1 48 350 Tm (PROJECTS) Tj ET
+0.05 0.46 0.43 RG 0.8 w 48 345 m 564 345 l S
+BT /F2 10 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 332 Tm (StudyPulse -- Course & Assignment Tracker \(2026\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 320 Tm (A responsive academic workload planner built with Flask and SQLite that helps students) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 309 Tm (balance deadlines, lab milestones, and weekly study blocks.) Tj ET
+BT /F1 8 Tf 0.330 0.390 0.490 rg 1 0 0 1 56 298 Tm (Technologies: Python, Flask, SQLite, Jinja2, CSS Grid, pytest) Tj ET
+BT /F2 10 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 285 Tm (CampusLoop -- Shuttle & Study Room Finder \(2025\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 273 Tm (A lightweight mobile-first web app aggregating campus shuttle stop ETAs and library study-) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 262 Tm (room availability into one accessible view.) Tj ET
+BT /F1 8 Tf 0.330 0.390 0.490 rg 1 0 0 1 56 251 Tm (Technologies: JavaScript, Python, REST API, HTML5, ARIA, SQLite) Tj ET
+BT /F2 10 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 238 Tm (LogSentinel -- HTTP Access Log Analyzer \(2025\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 226 Tm (A Python CLI and HTML report generator that parses web server logs to highlight anomalous) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 215 Tm (status spikes, slow endpoints, and top user agents.) Tj ET
+BT /F1 8 Tf 0.330 0.390 0.490 rg 1 0 0 1 56 204 Tm (Technologies: Python, CLI, Regex, SQLite, pytest) Tj ET
+BT /F2 10 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 191 Tm (NoteCards -- Markdown Spaced-Repetition Deck \(2024\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 179 Tm (Converts structured Markdown lecture notes into keyboard-driven flashcard review decks) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 56 168 Tm (using a simplified SM-2 interval scheduler.) Tj ET
+BT /F1 8 Tf 0.330 0.390 0.490 rg 1 0 0 1 56 157 Tm (Technologies: Python, JavaScript, Markdown, Flask, CSS3) Tj ET
+BT /F2 10 Tf 0.050 0.460 0.430 rg 1 0 0 1 48 138 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+0.05 0.46 0.43 RG 0.8 w 48 133 m 564 133 l S
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 120 Tm (* Python Web Development Specialization \(Sample\) - Coursera / University Partner \(Oct 2025\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 109 Tm (* Cloud Practitioner Foundations \(Sample\) - Cloud Academy \(Jun 2025\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 98 Tm (* Accessible Web Design & ARIA Essentials \(Sample\) - edX / W3Cx Sample Track \(Jan 2025\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 87 Tm (* Dean's Honor List -- Engineering & Sciences \(Sample\) - Sample State University \(Fall 2023 -) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 76 Tm (Spring 2026\)) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 65 Tm (* Best Civic Utility Prototype -- Campus Hackathon \(Sample\) - Annual Student CodeFest \(Nov) Tj ET
+BT /F1 9 Tf 0.200 0.250 0.330 rg 1 0 0 1 48 54 Tm (2025\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7098
+%%EOF

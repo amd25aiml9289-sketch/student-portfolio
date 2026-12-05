@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime SQLite database & local data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor / OS metadata
+.DS_Store
+.vscode/
+.idea/

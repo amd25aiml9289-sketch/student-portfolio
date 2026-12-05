@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Page Not Found — {{ meta.site_title if meta else "Student Portfolio" }}{% endblock %}
+
+{% block content %}
+<section class="section error-section">
+  <div class="container error-box">
+    <p class="section-eyebrow">404 Error</p>
+    <h1 class="section-title">Page not found</h1>
+    <p class="section-subtitle">The page you requested does not exist or has moved.</p>
+    <a class="btn btn-primary" href="{{ url_for('index') }}">Back to Portfolio Home</a>
+  </div>
+</section>
+{% endblock %}
